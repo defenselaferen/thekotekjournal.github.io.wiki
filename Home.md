@@ -4,4 +4,4 @@ Tempat Penjualan Ternak Terbaik Yabg berada di Sumatera Utara, Indonesia
 Dengan Kepemilikan oleh Windhrlan Siallagan
 
 ***
-_Copyright ©_2020 
+Copyright © 2020 By TEAM THEKOTEK
